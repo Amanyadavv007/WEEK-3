@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aman | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Aman</h1>
+    <p>BTech CSE Student | Galgotias University</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+    <button id="theme-toggle" type="button">Dark Mode</button>
+  </nav>
+
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="about">
+        <img src="profile.png" alt="Profile picture of Aman">
+        <p>Hi! I'm Aman, a Computer Science &amp; Engineering student (2024-2028)
+        who loves building useful software. I enjoy Java, web development,
+        and turning ideas into working projects.</p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>Java (OOP, Swing GUI)</li>
+        <li>HTML &amp; CSS</li>
+        <li>Problem solving</li>
+        <li>Git &amp; GitHub</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="cards">
+        <article>
+          <img src="p1.png" alt="Canteen billing system project banner">
+          <h3>Canteen Billing System</h3>
+          <p>Java Swing GUI app to create bills for a restaurant or canteen.</p>
+        </article>
+        <article>
+          <img src="p2.png" alt="Spotify mood recommender project banner">
+          <h3>Spotify Mood Recommender</h3>
+          <p>Java app that suggests playlists based on the mood you type in.</p>
+        </article>
+        <article>
+          <img src="p3.png" alt="GU Adda community platform banner">
+          <h3>GU Adda</h3>
+          <p>A student community platform for Galgotias University.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <form action="#" method="post" id="contact-form" novalidate>
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email">
+        <span id="email-error" class="error"></span>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5"></textarea>
+        <button type="submit">Send Message</button>
+        <p id="form-success" class="success"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Aman. Built with HTML.</p>
+  </footer>
+  <button id="back-to-top" type="button" aria-label="Back to top">&#8679;</button>
+  <script src="script.js"></script>
+</body>
+</html>
